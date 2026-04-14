@@ -1,0 +1,183 @@
+2025-09-20 14:19:46,583 - azure.identity._credentials.environment - INFO - No environment configuration found.
+2025-09-20 14:19:46,602 - azure.identity._credentials.managed_identity - INFO - ManagedIdentityCredential will use IMDS
+2025-09-20 14:19:50,040 - azure.identity._credentials.environment - INFO - No environment configuration found.
+2025-09-20 14:19:50,042 - azure.identity._credentials.managed_identity - INFO - ManagedIdentityCredential will use IMDS
+2025-09-20 14:52:46,360 - SecurityScanner - INFO - Collected 2 system logs
+2025-09-20 14:52:46,361 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\System.evtx'
+2025-09-20 14:52:46,361 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 14:52:46,362 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Application.evtx'
+2025-09-20 14:52:46,362 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 14:52:46,362 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Security.evtx'
+2025-09-20 14:52:46,362 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:08:46,245 - SecurityScanner - INFO - Collected 2 system logs
+2025-09-20 15:08:46,247 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\System.evtx'
+2025-09-20 15:08:46,247 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:08:46,248 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Application.evtx'
+2025-09-20 15:08:46,248 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:08:46,249 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Security.evtx'
+2025-09-20 15:08:46,250 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:11:08,297 - SecurityScanner - INFO - Collected 2 system logs
+2025-09-20 15:11:08,298 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\System.evtx'
+2025-09-20 15:11:08,298 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:11:08,299 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Application.evtx'
+2025-09-20 15:11:08,300 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:11:08,300 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Security.evtx'
+2025-09-20 15:11:08,301 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:11:08,301 - SecurityScanner - INFO - Collected 1 logs from realtime source
+2025-09-20 15:11:08,302 - SecurityScanner - INFO - Collected 1 logs from realtime source
+2025-09-20 15:11:08,302 - SecurityScanner - INFO - Collected 1 logs from realtime source
+2025-09-20 15:26:30,862 - SecurityScanner - INFO - Collected 2 system logs
+2025-09-20 15:26:30,864 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\System.evtx'
+2025-09-20 15:26:30,865 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:26:30,865 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Application.evtx'
+2025-09-20 15:26:30,866 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:26:30,866 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Security.evtx'
+2025-09-20 15:26:30,866 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:32:38,098 - SecurityScanner - INFO - Collected 2 system logs
+2025-09-20 15:32:38,100 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\System.evtx'
+2025-09-20 15:32:38,101 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:32:38,101 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Application.evtx'
+2025-09-20 15:32:38,102 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:32:38,103 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Security.evtx'
+2025-09-20 15:32:38,103 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:38:40,933 - SecurityScanner - INFO - Collected 2 system logs
+2025-09-20 15:38:40,934 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\System.evtx'
+2025-09-20 15:38:40,934 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:38:40,935 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Application.evtx'
+2025-09-20 15:38:40,935 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:38:40,936 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Security.evtx'
+2025-09-20 15:38:40,936 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:38:45,019 - SecurityScanner - INFO - Collected 1 logs from syslog source
+2025-09-20 15:54:43,287 - SecurityScanner - INFO - Collected 2 system logs
+2025-09-20 15:54:43,289 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\System.evtx'
+2025-09-20 15:54:43,289 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:54:43,290 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Application.evtx'
+2025-09-20 15:54:43,291 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:54:43,291 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Security.evtx'
+2025-09-20 15:54:43,292 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:58:56,069 - SecurityScanner - INFO - Collected 2 system logs
+2025-09-20 15:58:56,070 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\System.evtx'
+2025-09-20 15:58:56,070 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:58:56,071 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Application.evtx'
+2025-09-20 15:58:56,071 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:58:56,072 - SecurityScanner - ERROR - File collection failed: [Errno 13] Permission denied: 'C:\\Windows\\System32\\winevt\\Logs\\Security.evtx'
+2025-09-20 15:58:56,072 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 15:58:56,073 - SecurityScanner - INFO - Collected 1 logs from file source
+2025-09-20 16:05:07,094 - SecurityScanner - INFO - Collected 291 system logs
+2025-09-20 16:05:07,225 - SecurityScanner - INFO - Collected 151 logs from command source
+2025-09-20 16:05:07,350 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:05:07,427 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:05:07,511 - SecurityScanner - INFO - Collected 151 logs from command source
+2025-09-20 16:05:07,646 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:05:07,713 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:11:44,200 - SecurityScanner - INFO - Collected 1733 system logs
+2025-09-20 16:11:44,277 - SecurityScanner - INFO - Collected 151 logs from command source
+2025-09-20 16:11:44,354 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:11:44,399 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:11:44,560 - SecurityScanner - INFO - Collected 995 additional logs
+2025-09-20 16:12:00,079 - SecurityScanner - INFO - Collected 1733 system logs
+2025-09-20 16:12:00,133 - SecurityScanner - INFO - Collected 151 logs from command source
+2025-09-20 16:12:00,208 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:12:00,249 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:12:00,412 - SecurityScanner - INFO - Collected 995 additional logs
+2025-09-20 16:12:32,797 - SecurityScanner - INFO - Collected 291 system logs
+2025-09-20 16:12:32,854 - SecurityScanner - INFO - Collected 151 logs from command source
+2025-09-20 16:12:32,932 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:12:32,971 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:16:44,576 - SecurityScanner - INFO - Collected 291 system logs
+2025-09-20 16:16:44,653 - SecurityScanner - INFO - Collected 151 logs from command source
+2025-09-20 16:16:44,728 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:16:44,769 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:19:53,757 - SecurityScanner - INFO - Collected 291 system logs
+2025-09-20 16:19:53,835 - SecurityScanner - INFO - Collected 151 logs from command source
+2025-09-20 16:19:53,901 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:19:53,947 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:42:11,293 - SecurityScanner - INFO - Collected 299 system logs
+2025-09-20 16:42:11,399 - SecurityScanner - INFO - Collected 159 logs from command source
+2025-09-20 16:42:11,531 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:42:11,836 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:49:41,692 - SecurityScanner - INFO - Collected 299 system logs
+2025-09-20 16:49:41,785 - SecurityScanner - INFO - Collected 159 logs from command source
+2025-09-20 16:49:41,866 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:49:41,910 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:51:53,681 - SecurityScanner - INFO - Collected 299 system logs
+2025-09-20 16:51:53,746 - SecurityScanner - INFO - Collected 159 logs from command source
+2025-09-20 16:51:53,832 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:51:53,878 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:56:48,089 - SecurityScanner - INFO - Collected 299 system logs
+2025-09-20 16:56:48,151 - SecurityScanner - INFO - Collected 159 logs from command source
+2025-09-20 16:56:48,227 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:56:48,268 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:58:15,707 - SecurityScanner - INFO - Collected 299 system logs
+2025-09-20 16:58:15,783 - SecurityScanner - INFO - Collected 159 logs from command source
+2025-09-20 16:58:15,863 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:58:15,908 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:58:16,002 - SecurityScanner - INFO - Collected 159 logs from command source
+2025-09-20 16:58:16,074 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:58:16,125 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:59:40,955 - SecurityScanner - INFO - Collected 299 system logs
+2025-09-20 16:59:41,004 - SecurityScanner - INFO - Collected 159 logs from command source
+2025-09-20 16:59:41,075 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:59:41,113 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 16:59:41,163 - SecurityScanner - INFO - Collected 159 logs from command source
+2025-09-20 16:59:41,232 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 16:59:41,268 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 17:06:15,541 - SecurityScanner - INFO - Collected 299 system logs
+2025-09-20 17:06:15,632 - SecurityScanner - INFO - Collected 159 logs from command source
+2025-09-20 17:06:15,711 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 17:06:15,757 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 17:30:31,612 - SecurityScanner - INFO - Collected 285 system logs
+2025-09-20 17:30:31,763 - SecurityScanner - INFO - Collected 145 logs from command source
+2025-09-20 17:30:31,897 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 17:30:31,985 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 17:34:12,665 - azure.identity._credentials.environment - INFO - No environment configuration found.
+2025-09-20 17:34:12,697 - azure.identity._credentials.managed_identity - INFO - ManagedIdentityCredential will use IMDS
+2025-09-20 22:16:57,115 - SecurityScanner - INFO - Collected 356 system logs
+2025-09-20 22:16:57,175 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 22:16:57,245 - SecurityScanner - INFO - Collected 216 logs from command source
+2025-09-20 22:16:57,295 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 22:35:28,488 - SecurityScanner - INFO - Collected 356 system logs
+2025-09-20 22:35:28,567 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 22:35:28,621 - SecurityScanner - INFO - Collected 216 logs from command source
+2025-09-20 22:35:28,654 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 22:52:01,519 - SecurityScanner - INFO - Collected 280 system logs
+2025-09-20 22:52:01,603 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 22:52:01,663 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 22:52:01,699 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 22:52:01,748 - SecurityScanner - INFO - Collected 280 logs from command source
+2025-09-20 22:52:15,473 - SecurityScanner - INFO - Collected 280 system logs
+2025-09-20 22:52:15,512 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 22:52:15,567 - SecurityScanner - INFO - Collected 140 logs from command source
+2025-09-20 22:52:15,599 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-20 22:52:15,641 - SecurityScanner - INFO - Collected 280 logs from command source
+2025-09-23 12:13:59,141 - SecurityScanner - INFO - Collected 317 system logs
+2025-09-23 12:13:59,201 - SecurityScanner - INFO - Collected 149 logs from command source
+2025-09-23 12:13:59,269 - SecurityScanner - INFO - Collected 168 logs from command source
+2025-09-23 12:13:59,317 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-23 12:14:59,604 - azure.identity._credentials.environment - INFO - No environment configuration found.
+2025-09-23 12:14:59,613 - azure.identity._credentials.managed_identity - INFO - ManagedIdentityCredential will use IMDS
+2025-09-23 12:15:02,597 - azure.identity._credentials.environment - INFO - No environment configuration found.
+2025-09-23 12:15:02,597 - azure.identity._credentials.managed_identity - INFO - ManagedIdentityCredential will use IMDS
+2025-09-23 12:20:51,920 - SecurityScanner - INFO - Collected 572 system logs
+2025-09-23 12:20:51,982 - SecurityScanner - INFO - Collected 142 logs from command source
+2025-09-23 12:20:52,037 - SecurityScanner - INFO - Collected 430 logs from command source
+2025-09-23 12:20:52,085 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-23 12:26:04,943 - azure.identity._credentials.environment - INFO - No environment configuration found.
+2025-09-23 12:26:04,944 - azure.identity._credentials.managed_identity - INFO - ManagedIdentityCredential will use IMDS
+2025-09-23 12:26:08,098 - azure.identity._credentials.environment - INFO - No environment configuration found.
+2025-09-23 12:26:08,099 - azure.identity._credentials.managed_identity - INFO - ManagedIdentityCredential will use IMDS
+2025-09-23 17:26:43,924 - SecurityScanner - INFO - Collected 412 system logs
+2025-09-23 17:26:43,987 - SecurityScanner - INFO - Collected 156 logs from command source
+2025-09-23 17:26:44,051 - SecurityScanner - INFO - Collected 256 logs from command source
+2025-09-23 17:26:44,097 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-23 17:26:44,163 - SecurityScanner - INFO - Collected 300 logs from command source
+2025-09-23 17:26:53,422 - SecurityScanner - INFO - Collected 412 system logs
+2025-09-23 17:26:53,493 - SecurityScanner - INFO - Collected 156 logs from command source
+2025-09-23 17:26:53,558 - SecurityScanner - INFO - Collected 256 logs from command source
+2025-09-23 17:26:53,607 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-23 17:26:53,674 - SecurityScanner - INFO - Collected 300 logs from command source
+2025-09-23 17:32:39,659 - SecurityScanner - INFO - Collected 410 system logs
+2025-09-23 17:32:39,727 - SecurityScanner - INFO - Collected 154 logs from command source
+2025-09-23 17:32:39,793 - SecurityScanner - INFO - Collected 256 logs from command source
+2025-09-23 17:32:39,844 - SecurityScanner - INFO - Collected 1 logs from command source
+2025-09-23 17:32:39,916 - SecurityScanner - INFO - Collected 299 logs from command source
